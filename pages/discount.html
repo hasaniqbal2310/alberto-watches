@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en" data-bs-theme="dark">
+<head>
+<meta charset="utf-8">
+<base href="../"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Discount Offers | Alberto Watches</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,500;0,6..96,600;1,6..96,500&family=Hanken+Grotesk:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+<link href="assets/css/style.css" rel="stylesheet">
+</head>
+<body>
+<div class="announcement">Offers and vouchers</div>
+<nav class="navbar site-nav"><div class="container"><a class="navbar-brand" href="index.html"><img src="assets/images/logo.jpeg" alt="Alberto Watches"></a><a class="btn btn-outline-forest" href="index.html">Back to Store</a></div></nav>
+<main class="container py-5"><div class="row justify-content-center"><div class="col-lg-8">
+<div class="page-hero mb-4"><div class="eyebrow">Special offers</div><h1>Discount & Voucher Offers</h1><p>Eligible offers are calculated automatically at checkout. Enter a coupon code in the voucher box there.</p></div>
+<div class="summary-card mb-3"><div class="eyebrow">Order value</div><h2>15% OFF</h2><p class="mb-0">15% off orders of Rs. 5,000 or more.</p></div>
+<div class="summary-card mb-3"><div class="eyebrow">Quantity</div><h2>7% OFF</h2><p class="mb-0">7% off when you buy 3 or more watches.</p></div>
+<div class="summary-card mb-3"><div class="eyebrow">Coupon code</div><h2>20% OFF</h2><p>Enter this code in the voucher box at checkout:</p><div class="d-flex align-items-center gap-3 flex-wrap"><code id="voucher-code" class="fs-4">037123</code><button class="btn btn-gold" id="copy-code" type="button">Copy Code</button></div><div id="copy-status" class="small mt-2" role="status"></div></div>
+<div class="alert alert-light border">If an order qualifies for more than one offer, only the largest discount applies. Offers are not combined.</div>
+<a href="pages/checkout.html" class="btn btn-gold">Go to Checkout</a>
+</div></div></main>
+<footer class="site-footer"><div class="container">© <span id="year"></span> Alberto Watch Company</div></footer>
+<script>document.getElementById('year').textContent=new Date().getFullYear();document.getElementById('copy-code').addEventListener('click',async()=>{try{await navigator.clipboard.writeText('037123');document.getElementById('copy-status').textContent='Coupon code copied.'}catch(e){document.getElementById('copy-status').textContent='Please copy this code: 037123'}});</script>
+</body></html>
